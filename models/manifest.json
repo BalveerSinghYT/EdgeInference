@@ -1,0 +1,26 @@
+{
+  "model.keras": {
+    "sha256": "5e2d61cb51de021f97c743b437673e45ead3e96806b09bf43b3e1a63d79f8b18",
+    "bytes": 353877
+  },
+  "labels.json": {
+    "sha256": "e4a094686e560aa5f7c0e31ee4d2d6d7c9dbcf792fad1c7f08f330a15d4aad01",
+    "bytes": 182
+  },
+  "model_fp32.tflite": {
+    "sha256": "a7426fb8e06414ad75ae2a298a1007c90c622bfc9f30faf804c91659d3f66ad1",
+    "bytes": 105848
+  },
+  "model_int8.tflite": {
+    "sha256": "fb3abe18adcb23afe4cfc8abe928f3b33125e02d4dacd7b88c4b2aca0a64469f",
+    "bytes": 33304
+  },
+  "calibration.npy": {
+    "sha256": "1db1fa4826d2b968877f648b60d651cdbaca579d47bbf3fbaa688306daf719a9",
+    "bytes": 3276928
+  },
+  "test_set.npz": {
+    "sha256": "1bc32146db2990a396099d69a69e7ea2e61f950ef6bb1496853ec5b0f9ab67a8",
+    "bytes": 9114442
+  }
+}

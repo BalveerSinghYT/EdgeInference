@@ -1,0 +1,13 @@
+{
+  "mode": "portrait",
+  "labels": [
+    "Male (dataset annotation)",
+    "Female (dataset annotation)"
+  ],
+  "architecture": "tiny",
+  "input_shape": [
+    64,
+    64,
+    1
+  ]
+}
