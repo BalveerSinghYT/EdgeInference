@@ -319,6 +319,6 @@ Add `--model models/model_fp32.tflite` to compare FP32, choosing a different out
 
 `models/training_metrics.json` and the JSON/CSV files in `benchmark/` contain saved results from earlier runs. They do not guarantee the same accuracy or latency on another machine or board. Use separate output filenames to retain those records.
 
-The current firmware and serial client are configured for **921600 baud**. The older [upgrade notes](UPGRADE_README.md) record a 115200-baud baseline and an unresolved timeout during the higher-speed experiment; those notes also contain older folder names and manual patches already applied in the current code. Follow this README for the current setup, and verify communication on your hardware.
+The current firmware and serial client are configured for **921600 baud**. The older [upgrade notes](https://github.com/BalveerSinghYT/EdgeInference/blob/9c4ecd769471f91eb7fc6fbb1b85ab410b8420d5/README.md) record a 115200-baud baseline and an unresolved timeout during the higher-speed experiment; those notes also contain older folder names and manual patches already applied in the current code. Follow this README for the current setup, and verify communication on your hardware.
 
 The included model files pass `training/verify_manifest.py`, and the embedded header matches the INT8 model. Windows installation, classic ESP32 compilation/upload, and physical board communication have not been rerun for this documentation update. The saved ESP32-S3 records do not establish compatibility or performance on a classic ESP32.
